@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bldihsd5lxidq"
+
+[deps]
+
+files=["res://Data/regions.name.translation", "res://Data/regions.population.translation", "res://Data/regions.volatility.translation"]
+
+source_file="res://Data/regions.csv"
+dest_files=["res://Data/regions.name.translation", "res://Data/regions.population.translation", "res://Data/regions.volatility.translation"]
+
+[params]
+
+compress=true
+delimiter=0

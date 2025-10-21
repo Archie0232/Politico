@@ -1,0 +1,36 @@
+[gd_scene load_steps=2 format=3 uid="uid://cyfrsi5sa13dl"]
+
+[ext_resource type="Script" path="res://Scripts/HUD.gd" id="1"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1")
+groups = ["hud"]
+
+[node name="Tooltip" type="Panel" parent="."]
+visible = false
+offset_right = 320.0
+offset_bottom = 180.0
+
+[node name="VBox" type="VBoxContainer" parent="Tooltip"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 6.0
+offset_right = 310.0
+offset_bottom = 170.0
+
+[node name="Title" type="Label" parent="Tooltip/VBox"]
+layout_mode = 2
+text = "Region"
+
+[node name="Info" type="RichTextLabel" parent="Tooltip/VBox"]
+layout_mode = 2
+bbcode_enabled = true
+fit_content = true
+autowrap_mode = 2
+
+[node name="Buttons" type="HBoxContainer" parent="Tooltip/VBox"]
+layout_mode = 2
+
+[node name="RunElection" type="Button" parent="Tooltip/VBox/Buttons"]
+layout_mode = 2
+text = "Run Election"
